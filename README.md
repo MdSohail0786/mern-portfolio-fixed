@@ -1,5 +1,5 @@
 # ⬡ Sohail Sayed — Space Station Portfolio
-### MERN Stack | React + Vite · Node.js · Express · MongoDB
+## MERN Stack | React + Vite · Node.js · Express · MongoDB
 
 A futuristic space-station themed developer portfolio with a full MERN stack backend.
 
